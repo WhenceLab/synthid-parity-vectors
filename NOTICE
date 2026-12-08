@@ -1,0 +1,20 @@
+SynthID-Text parity vectors, release parity-v0
+Copyright 2026 Sylvain Deauré (WhenceLab, ORCID 0009-0009-1013-0873).
+
+Code (all .py files): Apache License 2.0, see LICENSE.
+
+Vectors (vectors/*.jsonl): frozen inputs and the outputs of the DeepMind
+reference implementation on them, released under the Creative Commons
+Attribution 4.0 International licence (CC BY 4.0, full text in
+LICENSE-VECTORS), https://creativecommons.org/licenses/by/4.0/legalcode
+
+This repository contains no source code from google-deepmind/synthid-text. The
+builder and adapter_deepmind.py import it from a separate checkout
+(commit 07c83fea815b78d9454f9df18fdef8d940803e7c, Apache License 2.0,
+Copyright 2026 Google LLC). build_parity.py copies six Threefry-2x32 known
+answers from that project's hashing_function_test.py (three Random123 KAT
+vectors and three JAX-generated outputs) to check the reference before
+building.
+
+Not affiliated with Google DeepMind or Hugging Face. SynthID is a Google
+trademark.

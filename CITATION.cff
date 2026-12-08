@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use these vectors, please cite them as below."
+type: dataset
+title: "SynthID-Text parity vectors: known-answer tests from the DeepMind synthid-text reference (key/depth interface)"
+version: "parity-v0"
+date-released: "2026-12-07"
+repository-code: "https://github.com/WhenceLab/synthid-parity-vectors"
+license:
+  - CC-BY-4.0
+  - Apache-2.0
+authors:
+  - family-names: "Deauré"
+    given-names: "Sylvain"
+    orcid: "https://orcid.org/0009-0009-1013-0873"
+    affiliation: "WhenceLab"
+keywords:
+  - "text watermarking"
+  - "SynthID-Text"
+  - "conformance testing"
+  - "known-answer test vectors"
+  - "Threefry"
+references:
+  - type: software
+    title: "SynthID Text"
+    authors:
+      - name: "Google DeepMind"
+    repository-code: "https://github.com/google-deepmind/synthid-text"
+    commit: "07c83fea815b78d9454f9df18fdef8d940803e7c"
+    license: Apache-2.0
+  - type: article
+    title: "Scalable watermarking for identifying large language model outputs"
+    authors:
+      - family-names: "Dathathri"
+        given-names: "Sumanth"
+      - name: "et al."
+    journal: "Nature"
+    volume: 634
+    start: 818
+    end: 823
+    year: 2024
+    doi: "10.1038/s41586-024-08025-4"
