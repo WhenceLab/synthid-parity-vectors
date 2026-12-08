@@ -1,0 +1,32 @@
+{
+  "title": "SynthID-Text parity vectors: known-answer tests from the DeepMind synthid-text reference (key/depth interface)",
+  "upload_type": "dataset",
+  "description": "<p>Known-answer test vectors for SynthID-Text, generated on CPU from google-deepmind/synthid-text at commit 07c83fea, with a validator and three adapters (DeepMind reference, negative control, port template). Integer outputs (g-values, masks) are an exact target; processor scores can be compared across devices with the validator's --portable mode.</p><p>Vectors: CC BY 4.0. Code: Apache 2.0.</p>",
+  "creators": [
+    {
+      "name": "Deauré, Sylvain",
+      "orcid": "0009-0009-1013-0873",
+      "affiliation": "WhenceLab"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "text watermarking",
+    "SynthID-Text",
+    "conformance testing",
+    "known-answer test vectors",
+    "Threefry"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/google-deepmind/synthid-text/tree/07c83fea815b78d9454f9df18fdef8d940803e7c",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.1038/s41586-024-08025-4",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ]
+}
