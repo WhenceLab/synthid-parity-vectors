@@ -305,6 +305,6 @@ published under the same GitHub organization,
 
 ## Citing and contact
 
-Archived on Zenodo: [doi:10.5281/zenodo.24967781](https://doi.org/10.5281/zenodo.24967781)
-(release parity-v0-20261208). See also `CITATION.cff`. A new version of the vectors gets a new file name and a
+Archived on Zenodo: [doi:10.5281/zenodo.24967780](https://doi.org/10.5281/zenodo.24967780)
+(all versions; the Zenodo page lists the DOI of each release). See also `CITATION.cff`. A new version of the vectors gets a new file name and a
 new `kit_version`. To report a discrepancy, open an issue in this repository.
