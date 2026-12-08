@@ -3,6 +3,7 @@ message: "If you use these vectors, please cite them as below."
 type: dataset
 title: "SynthID-Text parity vectors: known-answer tests from the DeepMind synthid-text reference (key/depth interface)"
 version: "parity-v0"
+doi: "10.5281/zenodo.24967781"
 date-released: "2026-12-07"
 repository-code: "https://github.com/WhenceLab/synthid-parity-vectors"
 license:
